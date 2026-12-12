@@ -1,6 +1,7 @@
 # Emotion Detector — Flask AI App
 
 An AI emotion-detection web app built with Python and Flask — final project for **Build & Deploy AI Applications with Python & Flask**, course 8 of the IBM Full Stack Software Developer Professional Certificate (Coursera, through Re:Coded).
+**▶ Live demo:** https://mohamedalagamy200.github.io/emotion-detector-flask/
 
 ## Features
 - Enter any text and get an emotion analysis (anger, disgust, fear, joy, sadness)
